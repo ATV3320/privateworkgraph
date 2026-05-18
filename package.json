@@ -1,0 +1,21 @@
+{
+  "name": "confidential-workgraph",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.14.0",
+  "scripts": {
+    "dev": "pnpm web:dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "contracts:compile": "pnpm --filter @confidential-workgraph/contracts compile",
+    "contracts:test": "pnpm --filter @confidential-workgraph/contracts test",
+    "contracts:node": "pnpm --filter @confidential-workgraph/contracts node",
+    "contracts:deploy:local": "pnpm --filter @confidential-workgraph/contracts deploy:localhost",
+    "contracts:deploy:testnet": "pnpm --filter @confidential-workgraph/contracts deploy:testnet",
+    "contracts:export": "pnpm --filter @confidential-workgraph/contracts export",
+    "demo:seed": "pnpm --filter @confidential-workgraph/contracts seed:localhost",
+    "web:dev": "pnpm --filter @confidential-workgraph/web dev",
+    "web:build": "pnpm --filter @confidential-workgraph/web build"
+  }
+}

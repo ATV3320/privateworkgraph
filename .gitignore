@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+dist/
+cache/
+artifacts/
+coverage/
+coverage.json
+typechain-types/
+deployments/
+.env
+.env.local
+.env.*.local
+*.log
+!.env.example
+obsidian/
